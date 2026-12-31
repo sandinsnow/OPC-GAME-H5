@@ -278,3 +278,15 @@
 - 新测试：第 2→3 关推进、终关 gameEnd、第 3 关横幅 UI（共 +3）。
 
 全绿：`pnpm verify` **103 测试** · `pnpm sim` G-BAL · `pnpm build` **98.6 KB gzip**。待折回：docs/02 关卡章节（三关）、docs/05 事件 stageRange 口径、docs/07 计划。
+
+---
+
+## 11. 发布（2026-12-31）：README 重写 + GitHub 仓库 + CI + Pages 上线
+
+- README.md 重写：玩法核心 / 本地运行 / 门禁 / 目录 / 部署 / 已知未做项。
+- 仓库 <https://github.com/sandinsnow/OPC-GAME-H5>：git init → main 推送（rebase 保留远端 Initial commit）。
+- CI：`.github/workflows/ci.yml`（Node 24 + pnpm 12：verify + G-BAL 12000 局 + build + budget）；deploy.yml（verify+sim 后 build → actions/deploy-pages@v4）。
+- tag：v0.3.0（初推提交）+ v0.3.1 release（API 创建，指向实际部署提交 da32d41）。
+- Pages：<https://sandinsnow.github.io/OPC-GAME-H5/> 已验证 200 且内容正确；Pages 源 = GitHub Actions（workflow 模式，已确认）。
+- CI 排障两轮：①pnpm 12 不再读 package.json 的 pnpm 字段 → 构建设置迁到 pnpm-workspace.yaml（含 dangerouslyAllowAllBuilds，esbuild 构建脚本放行）；②AI 提示词中文字串触发 check-copy 门禁 → 行尾 copy-ok 豁免（模型侧文案非玩家界面）。
+- 网络备注：本机代理对 github.com 间歇 502，部分提交经 Git Contents API 直推；本地 HEAD（884263b）与远端 da32d41 内容一致，待网络稳定 `git fetch && git rebase origin/main` 对齐。
