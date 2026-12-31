@@ -190,11 +190,11 @@ export function parseGeneratedEvent(raw: string): GameEvent | null {
 export async function aiPickChoice(provider: AiProvider, event: GameEvent): Promise<number | null> {
   if (provider.kind === 'preset') return null
   const prompt = [
-    `事件标题：${event.title}`,
-    `事件描述：${event.description}`,
-    '可选行动：',
-    ...event.choices.map((choice, index) => `${index}. ${choice.text}（代价与收益：${JSON.stringify(choice.effects)}）`),
-    `请以一个小公司老板的视角选择最合理的一项，只回复 JSON：{"choice": 序号}。`,
+    `事件标题：${event.title}`, // copy-ok 模型提示词，不进玩家界面
+    `事件描述：${event.description}`, // copy-ok 模型提示词
+    '可选行动：', // copy-ok 模型提示词
+    ...event.choices.map((choice, index) => `${index}. ${choice.text}（代价与收益：${JSON.stringify(choice.effects)}）`), // copy-ok 模型提示词
+    `请以一个小公司老板的视角选择最合理的一项，只回复 JSON：{"choice": 序号}。`, // copy-ok 模型提示词
   ].join('\n')
   try {
     const raw = await provider.generate({ kind: 'event', prompt, temperature: 0.3, maxTokens: 32 }, AbortSignal.timeout(10000))
