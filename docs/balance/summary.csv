@@ -1,0 +1,13 @@
+class,strategy,runs,reachedStage2,reachedEnding,bankrupt,medianDays,medianStage1Events,medianNetEnergy,minEnergyAvg,fatigueRate,avgIncome,endings
+cls_tech,aggressive,1000,0.9910,0.2000,0.0000,107,15,2.00,0,1.0000,58136,terminal_health:0.800|ed_boutique:0.147|ed_job:0.047|ed_super:0.006
+cls_tech,steady,1000,1.0000,1.0000,0.0000,150,15,4.00,95,0.0000,353910,ed_job:0.422|ed_boutique:0.373|ed_super:0.205
+cls_tech,random,1000,0.4800,0.4430,0.5570,47,16,9.00,43,0.4410,30468,ed_job:0.433|terminal_bankrupt:0.557|ed_boutique:0.010
+cls_design,aggressive,1000,0.9940,0.2590,0.0000,116,15,2.00,0,1.0000,60315,terminal_health:0.741|ed_boutique:0.207|ed_job:0.044|ed_super:0.008
+cls_design,steady,1000,1.0000,1.0000,0.0000,150,15,4.00,98,0.0000,353728,ed_boutique:0.318|ed_super:0.221|ed_job:0.461
+cls_design,random,1000,0.4250,0.3870,0.6130,43,15,9.00,40,0.4360,28036,ed_job:0.364|terminal_bankrupt:0.613|ed_boutique:0.022|ed_super:0.001
+cls_content,aggressive,1000,0.9890,0.2230,0.0000,108,15,-1.00,0,0.9810,45965,terminal_health:0.777|ed_boutique:0.086|ed_job:0.137
+cls_content,steady,1000,1.0000,1.0000,0.0000,150,15,4.00,92,0.0000,337152,ed_super:0.206|ed_job:0.413|ed_boutique:0.381
+cls_content,random,1000,0.4960,0.4350,0.5650,47,16,10.00,42,0.4430,32150,terminal_bankrupt:0.565|ed_job:0.417|ed_boutique:0.015|ed_super:0.003
+cls_biz,aggressive,1000,0.9940,0.2430,0.0000,114,15,-1.00,0,0.9860,58328,terminal_health:0.757|ed_boutique:0.224|ed_job:0.012|ed_super:0.007
+cls_biz,steady,1000,1.0000,1.0000,0.0000,150,15,4.00,99,0.0000,377019,ed_job:0.384|ed_boutique:0.300|ed_super:0.316
+cls_biz,random,1000,0.4670,0.3980,0.6020,42,15,8.00,35,0.5350,33866,ed_boutique:0.018|ed_job:0.370|terminal_bankrupt:0.602|ed_super:0.010

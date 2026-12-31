@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: pnpm/action-setup@v4
+      - name: 安装依赖（锁定 lockfile）
+        run: pnpm install --frozen-lockfile
+      - name: 类型 + 测试 + 架构/文案/内容三校验
+        run: pnpm verify
+      - name: 平衡门禁 G-BAL（12000 局蒙特卡洛）
+        run: pnpm sim
+      - name: 生产构建
+        run: pnpm build
+      - name: 包体预算
+        run: pnpm budget

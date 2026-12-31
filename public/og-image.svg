@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <title>一人公司 · OPC 创业模拟器</title>
+  <defs>
+    <linearGradient id="bg" x1="160" y1="60" x2="1080" y2="590" gradientUnits="userSpaceOnUse"><stop stop-color="#F8F3EA"/><stop offset="1" stop-color="#EDE4D5"/></linearGradient>
+    <linearGradient id="screen" x1="707" y1="221" x2="902" y2="369" gradientUnits="userSpaceOnUse"><stop stop-color="#344641"/><stop offset="1" stop-color="#202D2C"/></linearGradient>
+    <pattern id="grain" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r=".8" fill="#8D765B" opacity=".08"/><circle cx="18" cy="15" r=".6" fill="#8D765B" opacity=".07"/></pattern>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/>
+  <circle cx="1030" cy="94" r="173" fill="#DCE2D2" opacity=".8"/>
+  <circle cx="681" cy="531" r="163" fill="#E9D8BE" opacity=".55"/>
+  <path d="M628 112C704 58 839 57 930 105C1022 153 1064 248 1047 337" stroke="#D7CAB5" stroke-width="2" stroke-dasharray="7 12" stroke-linecap="round"/>
+  <circle cx="628" cy="112" r="8" fill="#7C9B86"/>
+  <circle cx="930" cy="105" r="8" fill="#D88958"/>
+  <circle cx="1047" cy="337" r="8" fill="#8C7BAE"/>
+  <text x="82" y="138" fill="#A66542" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" letter-spacing="7">OPC</text>
+  <text x="78" y="253" fill="#1F2927" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="94" font-weight="800" letter-spacing="-3">一人公司</text>
+  <text x="84" y="319" fill="#59645E" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="29">一个人 + AI，能撑起一家公司吗？</text>
+  <rect x="84" y="365" width="64" height="6" rx="3" fill="#D88958"/>
+  <text x="84" y="422" fill="#7A756B" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="22">3 个时段 · 6 项资源 · 20 分钟试错</text>
+  <ellipse cx="861" cy="515" rx="252" ry="28" fill="#B9A88E" opacity=".22"/>
+  <path d="M645 423H1075L1101 457H620L645 423Z" fill="#BD9165"/>
+  <path d="M620 457H1101V480H620V457Z" fill="#98704E"/>
+  <path d="M674 480V552M1048 480V552" stroke="#826146" stroke-width="18" stroke-linecap="round"/>
+  <rect x="703" y="232" width="215" height="181" rx="15" fill="#3B4944"/>
+  <rect x="715" y="244" width="191" height="157" rx="8" fill="url(#screen)"/>
+  <rect x="739" y="272" width="78" height="11" rx="5" fill="#87A693" opacity=".7"/>
+  <rect x="739" y="299" width="143" height="8" rx="4" fill="#688278" opacity=".6"/>
+  <rect x="739" y="317" width="111" height="8" rx="4" fill="#688278" opacity=".45"/>
+  <rect x="739" y="352" width="43" height="31" rx="6" fill="#DA8E5D"/>
+  <rect x="792" y="352" width="43" height="31" rx="6" fill="#7FA28D"/>
+  <rect x="845" y="352" width="43" height="31" rx="6" fill="#9482B6"/>
+  <path d="M688 413H933L956 434H665L688 413Z" fill="#68766E"/>
+  <rect x="946" y="329" width="105" height="94" rx="15" fill="#E3D9C8"/>
+  <rect x="959" y="343" width="79" height="51" rx="11" fill="#42534E"/>
+  <circle cx="982" cy="365" r="7" fill="#E5A06D"/>
+  <circle cx="1003" cy="365" r="7" fill="#91AF99"/>
+  <path d="M1017 368H1026" stroke="#789486" stroke-width="4" stroke-linecap="round"/>
+  <path d="M999 316V329M983 316V329" stroke="#87958B" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="999" cy="309" r="10" fill="#87958B"/>
+  <circle cx="983" cy="309" r="10" fill="#87958B"/>
+  <path d="M970 381C957 404 967 426 999 426C1031 426 1041 404 1028 381" fill="#D4C8B5"/>
+  <rect x="632" y="393" width="52" height="30" rx="5" transform="rotate(-6 632 393)" fill="#F6F0E4"/>
+  <path d="M643 405L670 401M642 414L665 410" stroke="#C2B197" stroke-width="3" stroke-linecap="round"/>
+  <path d="M671 382L682 417" stroke="#D88958" stroke-width="7" stroke-linecap="round"/>
+  <path d="M594 407H622L617 433H599L594 407Z" fill="#C97850"/>
+  <path d="M608 407C606 389 621 385 619 368C618 358 612 354 607 351" stroke="#56765F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M609 386C589 382 583 368 589 357C606 359 616 371 609 386Z" fill="#78967A"/>
+  <path d="M616 374C616 356 630 348 643 352C643 367 632 376 616 374Z" fill="#5E7C66"/>
+  <rect width="1200" height="630" rx="28" fill="url(#grain)"/>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="920" viewBox="0 0 520 920" fill="none">
+  <title>第二关：人与 AI 协作的工作台</title>
+  <defs>
+    <linearGradient id="wall" x1="260" y1="0" x2="260" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#E8E5D9"/><stop offset="1" stop-color="#F6F1E7"/></linearGradient>
+    <linearGradient id="fade" x1="260" y1="380" x2="260" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#F6F1E7" stop-opacity="0"/><stop offset="1" stop-color="#F6F1E7"/></linearGradient>
+    <linearGradient id="panel" x1="160" y1="150" x2="300" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#334441"/><stop offset="1" stop-color="#202D2C"/></linearGradient>
+    <pattern id="grain" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="2" r=".6" fill="#7D725F" opacity=".08"/><circle cx="14" cy="12" r=".5" fill="#7D725F" opacity=".07"/></pattern>
+  </defs>
+  <rect width="520" height="920" fill="#F6F1E7"/>
+  <rect width="520" height="570" fill="url(#wall)"/>
+  <circle cx="431" cy="89" r="111" fill="#D8DDCD" opacity=".7"/>
+  <circle cx="73" cy="132" r="72" fill="#EAD6BC" opacity=".55"/>
+  <path d="M31 86H167M42 99H156" stroke="#D1C6B2" stroke-width="6" stroke-linecap="round"/>
+  <rect x="371" y="48" width="92" height="108" rx="8" fill="#CCD8CB"/>
+  <path d="M390 137L413 104L430 122L448 83L451 156H390V137Z" fill="#9DB49D"/>
+  <circle cx="433" cy="72" r="13" fill="#F0D2A0"/>
+  <path d="M153 190C153 126 207 91 269 91C331 91 376 129 376 190" stroke="#D6CAB6" stroke-width="18"/>
+  <path d="M159 190C159 134 210 103 269 103C328 103 369 135 369 190" stroke="#F1EADD" stroke-width="9"/>
+  <rect x="46" y="192" width="116" height="89" rx="8" fill="#C7B59C"/>
+  <rect x="55" y="201" width="98" height="71" rx="4" fill="#2D3C3B"/>
+  <path d="M69 251L91 227L109 242L133 217" stroke="#7EA58F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="133" cy="217" r="5" fill="#E7A268"/>
+  <path d="M103 281V303" stroke="#8A775E" stroke-width="8"/>
+  <rect x="185" y="153" width="160" height="137" rx="11" fill="#3C4945"/>
+  <rect x="194" y="162" width="142" height="119" rx="5" fill="url(#panel)"/>
+  <rect x="209" y="179" width="55" height="8" rx="4" fill="#7E9D8C" opacity=".65"/>
+  <rect x="209" y="197" width="111" height="6" rx="3" fill="#5C746B" opacity=".55"/>
+  <rect x="209" y="211" width="89" height="6" rx="3" fill="#5C746B" opacity=".4"/>
+  <rect x="209" y="237" width="31" height="27" rx="5" fill="#D98858"/>
+  <rect x="248" y="237" width="31" height="27" rx="5" fill="#6C9482"/>
+  <rect x="287" y="237" width="31" height="27" rx="5" fill="#8B7BAE"/>
+  <path d="M264 290V311" stroke="#6B766D" stroke-width="10"/>
+  <rect x="378" y="186" width="94" height="81" rx="8" fill="#C7B59C"/>
+  <rect x="386" y="194" width="78" height="65" rx="4" fill="#344441"/>
+  <circle cx="425" cy="226" r="17" stroke="#D5A074" stroke-width="5"/>
+  <path d="M425 238V253M408 253H442" stroke="#7EA58F" stroke-width="4" stroke-linecap="round"/>
+  <path d="M424 267V288" stroke="#8A775E" stroke-width="8"/>
+  <path d="M183 156C208 129 239 123 265 131M291 133C320 119 348 130 360 153" stroke="#AAB9A6" stroke-width="3" stroke-dasharray="5 7" stroke-linecap="round"/>
+  <circle cx="181" cy="157" r="5" fill="#7B9A86"/>
+  <circle cx="363" cy="153" r="5" fill="#7B9A86"/>
+  <ellipse cx="261" cy="411" rx="219" ry="18" fill="#B9AC97" opacity=".25"/>
+  <path d="M41 357H472L487 383H27L41 357Z" fill="#B98D63"/>
+  <path d="M27 383H487V399H27V383Z" fill="#98704E"/>
+  <path d="M59 399V464M451 399V464" stroke="#826146" stroke-width="13" stroke-linecap="round"/>
+  <rect x="215" y="315" width="99" height="42" rx="12" fill="#E2D8C7"/>
+  <rect x="227" y="322" width="75" height="23" rx="7" fill="#42534E"/>
+  <circle cx="243" cy="333" r="4" fill="#E49A62"/>
+  <circle cx="256" cy="333" r="4" fill="#8BAD95"/>
+  <path d="M263 334H290" stroke="#799386" stroke-width="3" stroke-linecap="round"/>
+  <path d="M264 294V315M280 294V315" stroke="#89958C" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="264" cy="294" rx="8" ry="5" fill="#89958C"/>
+  <ellipse cx="280" cy="294" rx="8" ry="5" fill="#89958C"/>
+  <rect x="337" y="340" width="55" height="17" rx="4" transform="rotate(5 337 340)" fill="#F2EBDD"/>
+  <path d="M349 348H376" stroke="#C4B49B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M384 321L393 356" stroke="#D17F53" stroke-width="5" stroke-linecap="round"/>
+  <path d="M109 326H137L132 357H114L109 326Z" fill="#CA7952"/>
+  <path d="M123 327C121 311 136 307 134 291C133 282 127 278 122 275" stroke="#56765F" stroke-width="4" stroke-linecap="round"/>
+  <path d="M124 309C107 305 101 293 106 283C120 284 130 294 124 309Z" fill="#78967A"/>
+  <path d="M130 299C130 283 142 276 154 279C154 292 145 301 130 299Z" fill="#5E7C66"/>
+  <rect y="410" width="520" height="170" fill="url(#fade)"/>
+  <rect width="520" height="920" fill="url(#grain)"/>
+</svg>
